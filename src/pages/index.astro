@@ -84,6 +84,7 @@ const jsonLd = {
           <h1 class="sr-only">Your Baraat Playlist, From Groom Entry to Afterparty</h1>
           <p class="story-headline" id="phaseHeadline">Baraat nikli.</p>
           <p class="story-body" id="phaseBody">The gate opens, the band strikes up, and a 12-minute journey immediately becomes a matter of family honour.</p>
+          <a class="story-link" id="phaseLink" href="/baraat-meaning/">What is baraat swagat? <span aria-hidden="true">→</span></a>
         </section>
 
         <div class="music-card" id="musicCard">
@@ -245,13 +246,13 @@ const jsonLd = {
 (() => {
   'use strict';
   const phases = [
-    { time:'5:30 PM', title:'Sehra Bandi & Entry', headline:'The groom is almost ready.', body:'A sehra is being adjusted for the fourth time. Someone is looking for the car keys. Phupaji has taken charge of the entire operation.', image:'/assets/phase-sehra.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Ainvayi Ainvayi', artist:'Salim-Sulaiman · Sunidhi Chauhan', video:'uvf0bsywl4A', chaos:8, songs: [] },
-    { time:'6:30 PM', title:'Swagat & Dhol Ki Thaap', headline:'Baraat nikli.', body:'The gate opens, the band strikes up, and a 12-minute journey immediately becomes a matter of family honour.', image:'/assets/phase-nikli.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Gallan Goodiyaan', artist:'Shankar Mahadevan · Sukhwinder Singh · Yashita Sharma', video:'jCEdTq3j-0U', chaos:18, songs: [] },
-    { time:'7:30 PM', title:'Pehli Gali & Joota Chupai', headline:'The road is now the dance floor.', body:'The lane is narrow, the baraat is 400 metres wide, and a scooter has become an honorary member of the procession.', image:'/assets/phase-gali.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'London Thumakda', artist:'Labh Janjua · Sonu Kakkar · Neha Kakkar', video:'udra3Mfw2oo', chaos:35, songs: [] },
-    { time:'8:30 PM', title:'Uncle Era', headline:'The uncle has taken over.', body:'He removed his jacket. He loosened one button. He has made eye contact with the DJ. There is no stopping what comes next.', image:'/assets/phase-uncle.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Kala Chashma', artist:'Amar Arshi · Badshah · Neha Kakkar', video:'k4yXQkG2s1E', chaos:54, songs: [] },
-    { time:'9:30 PM', title:'DJ Ka Panga', headline:'The DJ has lost all restraint.', body:'The bass is negotiating with the power grid. Pink lights everywhere. Three cousins are doing the same move with three different levels of confidence.', image:'/assets/phase-dj.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Sauda Khara Khara', artist:'Diljit Dosanjh · Sukhbir', video:'LYEqeUr-158', chaos:76, songs: [] },
-    { time:'10:30 PM', title:'Ladkewale vs Ladkiwale', headline:'Everybody remember the groom?', body:'Phones go up. The parasol is perfectly positioned. For twelve seconds the entire family coordinates like a world-class production crew.', image:'/assets/phase-entry.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Tenu Leke', artist:'Sonu Nigam · Mahalakshmi Iyer', video:'Cu3QpWEfqgg', chaos:68, songs: [] },
-    { time:'12:00 AM', title:'Bas Ek Peg', headline:'The stove is still lit.', body:'The dhol is resting. The chai is not. A small group has discovered one more song, and the DJ has accepted the challenge personally.', image:'/assets/phase-last-song.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Choo Lo', artist:'The Local Train · Raman Negi', video:'sFMRqxCexDk', chaos:22, songs: [] }
+    { link:'/sehra-bandi-songs/', linkText:'Sehra bandi songs', time:'5:30 PM', title:'Sehra Bandi & Entry', headline:'The groom is almost ready.', body:'A sehra is being adjusted for the fourth time. Someone is looking for the car keys. Phupaji has taken charge of the entire operation.', image:'/assets/phase-sehra.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Ainvayi Ainvayi', artist:'Salim-Sulaiman · Sunidhi Chauhan', video:'uvf0bsywl4A', chaos:8, songs: [] },
+    { link:'/baraat-meaning/', linkText:'What is baraat swagat?', time:'6:30 PM', title:'Swagat & Dhol Ki Thaap', headline:'Baraat nikli.', body:'The gate opens, the band strikes up, and a 12-minute journey immediately becomes a matter of family honour.', image:'/assets/phase-nikli.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Gallan Goodiyaan', artist:'Shankar Mahadevan · Sukhwinder Singh · Yashita Sharma', video:'jCEdTq3j-0U', chaos:18, songs: [] },
+    { link:'/playlists/', linkText:'All 7 baraat playlists', time:'7:30 PM', title:'Pehli Gali & Joota Chupai', headline:'The road is now the dance floor.', body:'The lane is narrow, the baraat is 400 metres wide, and a scooter has become an honorary member of the procession.', image:'/assets/phase-gali.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'London Thumakda', artist:'Labh Janjua · Sonu Kakkar · Neha Kakkar', video:'udra3Mfw2oo', chaos:35, songs: [] },
+    { link:'/old-hindi-baraat-songs/', linkText:'Old Hindi baraat songs', time:'8:30 PM', title:'Uncle Era', headline:'The uncle has taken over.', body:'He removed his jacket. He loosened one button. He has made eye contact with the DJ. There is no stopping what comes next.', image:'/assets/phase-uncle.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Kala Chashma', artist:'Amar Arshi · Badshah · Neha Kakkar', video:'k4yXQkG2s1E', chaos:54, songs: [] },
+    { link:'/playlists/', linkText:'The full baraat songs list', time:'9:30 PM', title:'DJ Ka Panga', headline:'The DJ has lost all restraint.', body:'The bass is negotiating with the power grid. Pink lights everywhere. Three cousins are doing the same move with three different levels of confidence.', image:'/assets/phase-dj.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Sauda Khara Khara', artist:'Diljit Dosanjh · Sukhbir', video:'LYEqeUr-158', chaos:76, songs: [] },
+    { link:'/baraat-entry-songs-for-groom/', linkText:'Groom entry songs', time:'10:30 PM', title:'Ladkewale vs Ladkiwale', headline:'Everybody remember the groom?', body:'Phones go up. The parasol is perfectly positioned. For twelve seconds the entire family coordinates like a world-class production crew.', image:'/assets/phase-entry.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Tenu Leke', artist:'Sonu Nigam · Mahalakshmi Iyer', video:'Cu3QpWEfqgg', chaos:68, songs: [] },
+    { link:'/songs/', linkText:'Every shadi song, searchable', time:'12:00 AM', title:'Bas Ek Peg', headline:'The stove is still lit.', body:'The dhol is resting. The chai is not. A small group has discovered one more song, and the DJ has accepted the challenge personally.', image:'/assets/phase-last-song.webp', desktopFocal:'center 36%', mobileFocal:'center 30%', song:'Choo Lo', artist:'The Local Train · Raman Negi', video:'sFMRqxCexDk', chaos:22, songs: [] }
   ];
 
   // Merge full 20 songs per phase from window.BARAAT_DATA
@@ -726,6 +727,8 @@ const jsonLd = {
 
     if ($('phaseHeadline')) $('phaseHeadline')!.textContent = p.headline;
     if ($('phaseBody')) $('phaseBody')!.textContent = p.body;
+    const pl = $('phaseLink') as HTMLAnchorElement | null;
+    if (pl) { pl.href = (p as any).link; pl.firstChild!.textContent = (p as any).linkText + ' '; }
 
     syncTimeline();
 
@@ -796,6 +799,7 @@ const jsonLd = {
   const initP = phases[currentIndex];
   if ($('phaseHeadline')) $('phaseHeadline')!.textContent = initP.headline;
   if ($('phaseBody')) $('phaseBody')!.textContent = initP.body;
+  { const pl = $('phaseLink') as HTMLAnchorElement | null; if (pl) { pl.href = (initP as any).link; pl.firstChild!.textContent = (initP as any).linkText + ' '; } }
 
   updateMusicUI(false);
 
@@ -1135,6 +1139,22 @@ const jsonLd = {
     margin: 0;
     max-width: 420px;
   }
+
+  .story-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    margin-top: 8px;
+    font-family: var(--ui);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .story-link:hover { color: var(--gold-hover, var(--gold)); }
+  .story-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
 
   /* Music Capsule */
   .music-card {
