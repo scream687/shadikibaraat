@@ -2,72 +2,92 @@
 // src/pages/baraat-songs-for-wedding-video.astro
 import ArticleLayout from '../layouts/ArticleLayout.astro';
 
+const URL = 'https://shadikibaraat.com/baraat-songs-for-wedding-video/';
+
+const groups = [
+  {
+    heading: '1. Cinematic Slow-Motion Groom Arrivals',
+    desc: 'Orchestral arrangements and big vocal lines for slow-motion shots of the groom stepping off the ghodi or out of the car.',
+    songs: [
+      { name: 'Azeem-O-Shaan Shahenshah', artist: 'A. R. Rahman', film: 'Jodhaa Akbar', vibe: 'Cinematic Brass', video: 'eNSkhTmLO7s' },
+      { name: 'Mangalayam', artist: 'A. R. Rahman', film: 'Saathiya', vibe: 'Traditional Soul', video: 'gve9u4vQWqI' },
+      { name: 'Jashn-E-Bahaara', artist: 'Javed Ali', film: 'Jodhaa Akbar', vibe: 'Romantic Grandeur', video: '4h1WFyOQv0Y' },
+    ],
+  },
+  {
+    heading: '2. High-Octane Dancing & Reel Drops',
+    desc: 'Heavy percussion and a clear drop, for quick-cut reels of 30 to 60 seconds.',
+    songs: [
+      { name: 'London Thumakda', artist: 'Amit Trivedi', film: 'Queen', vibe: 'Dhol Peak', video: 'udra3Mfw2oo' },
+      { name: 'Kala Chashma', artist: 'Badshah', film: 'Baar Baar Dekho', vibe: 'Viral Reel Drop', video: 'k4yXQkG2s1E' },
+      { name: 'Sauda Khara Khara', artist: 'Diljit Dosanjh', film: 'Good Newwz', vibe: 'Dance-Floor Fire', video: 'LYEqeUr-158' },
+    ],
+  },
+];
+
+const faqs = [
+  {
+    q: 'Can I use Bollywood songs in my wedding video on YouTube?',
+    a: "You can upload it, but the song will usually be detected by YouTube's Content ID system and the video will get a copyright claim. Depending on the label's settings, the claim can let the video stay up with ads, limit where it can be watched, or block it. A claim is not the same as a copyright strike and does not count against your channel.",
+  },
+  {
+    q: 'What is the difference between a copyright claim and a copyright strike?',
+    a: "A Content ID claim is applied automatically when YouTube matches the music, and it affects only that video. A copyright strike comes from a formal takedown request. It counts against your channel, and repeated strikes can lead to the channel being removed. Most wedding videos with film songs get claims, not strikes.",
+  },
+  {
+    q: 'What is the best song for a 60-second baraat Instagram reel?',
+    a: "Choose a song with an instantly recognisable drop and cut your best shot to land on it. Kala Chashma suits swagger shots, London Thumakda suits street dancing, and Sauda Khara Khara suits peak-energy dance-offs.",
+  },
+  {
+    q: "Why can't I find a Bollywood song in Instagram's music library?",
+    a: "Instagram's music catalogue depends on your account type and country. If your account does not have access to the licensed music library, Instagram points you to Meta's Sound Collection, a royalty-free library that is cleared for commercial use but does not include film songs.",
+  },
+  {
+    q: 'Can a wedding videographer use film songs in a portfolio or ad?',
+    a: "Be careful here. Publishing a film song in work that promotes a business is different from sharing a family video. If the video advertises your services, use music you have a licence for, or royalty-free music. This is general information, not legal advice. Check with the music label or a lawyer for your specific case.",
+  },
+];
+
 const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
+  '@context': 'https://schema.org',
+  '@graph': [
     {
-      "@type": "Article",
-      "headline": "Baraat Songs for Wedding Videos: Hindi Music Picks",
-      "description": "Expert music recommendations for wedding filmmakers and couples editing baraat highlights, reels, and cinematic teasers.",
-      "url": "https://shadikibaraat.com/baraat-songs-for-wedding-video/",
-      "image": "https://shadikibaraat.com/og/og-home.jpg",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Shadi Ki Baraat",
-        "url": "https://shadikibaraat.com/"
-      }
+      '@type': 'Article',
+      headline: 'Baraat Songs for Wedding Videos',
+      description: 'Hindi baraat songs for wedding teasers, reels and highlight films, matched to the type of edit, with sourced guidance on YouTube and Instagram copyright.',
+      dateModified: '2026-11-29',
+      url: URL,
+      image: 'https://shadikibaraat.com/og/og-home.jpg',
+      publisher: { '@type': 'Organization', name: 'Shadi Ki Baraat', url: 'https://shadikibaraat.com/' },
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://shadikibaraat.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Songs",
-          "item": "https://shadikibaraat.com/songs/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Wedding Video Songs",
-          "item": "https://shadikibaraat.com/baraat-songs-for-wedding-video/"
-        }
-      ]
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://shadikibaraat.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Playlists', item: 'https://shadikibaraat.com/playlists/' },
+        { '@type': 'ListItem', position: 3, name: 'Wedding Video Songs', item: URL },
+      ],
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can I use commercial Bollywood songs in my YouTube wedding video?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Uploading commercial Bollywood music to YouTube will usually trigger a Content ID claim by music labels (like T-Series, Zee Music, or YRF). This rarely blocks personal wedding videos, but the label may place ads on your video or restrict mobile playback in certain territories."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the best song for a 60-second baraat Instagram reel?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For fast-paced 60-second reels, tracks with instant recognizable drops work best: 'Kala Chashma' for sunglasses-on swagger, 'London Thumakda' for street dancing, or 'Sauda Khara Khara' for peak energy."
-          }
-        }
-      ]
-    }
-  ]
+      '@type': 'ItemList',
+      name: 'Baraat Songs for Wedding Videos',
+      itemListElement: groups.flatMap((g) => g.songs).map((s, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: { '@type': 'MusicRecording', name: s.name, byArtist: { '@type': 'Person', name: s.artist }, url: `https://www.youtube.com/watch?v=${s.video}` },
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    },
+  ],
 };
 ---
 
 <ArticleLayout
   title="Baraat Songs for Wedding Videos: Hindi Music Picks | Shadi Ki Baraat"
-  description="Best Hindi baraat songs for wedding teaser videos, reels, and cinematic highlights. Curated music picks grouped by montage style plus copyright guidance."
+  description="Hindi baraat songs for wedding teasers, reels and highlight films, matched to the edit, plus what really happens with copyright on YouTube and Instagram."
   badge="FILMMAKER & REEL PICKS"
   jsonLd={jsonLd}
 >
@@ -75,120 +95,82 @@ const jsonLd = {
     <p class="article-badge">Cinematic Soundtracks · Wedding Video Guide</p>
     <h1 class="article-title">Baraat Songs for Wedding Videos</h1>
     <p class="article-lead">
-      A memorable wedding teaser needs more than beautiful 120fps slow-motion shots; it requires a soundtrack that syncs with confetti pops, smoke canisters, and raw generational joy. Below are the best Hindi baraat songs categorized by video montage style, alongside crucial copyright guidance. To explore songs matched to each moment of the night, you can <a href="/playlists/">find songs by baraat phase</a>.
+      <strong>The right baraat song for a wedding video depends on the edit.</strong> A slow-motion teaser needs an orchestral build like <em>Azeem-O-Shaan Shahenshah</em>. A 30-second reel needs an instant drop like <em>Kala Chashma</em>, and a highlight film needs both. Below are songs grouped by edit style, a guide to matching music to each format, and what really happens with copyright when you post. For the whole procession in order, see the <a href="/playlists/">baraat songs list</a>.
     </p>
   </header>
 
-  <!-- Style 1: Cinematic Groom Entry Montage -->
-  <section class="curated-category">
-    <h2 class="category-heading">1. Cinematic Slow-Motion Groom Arrivals</h2>
-    <p class="category-desc">Grand orchestral arrangements and regal vocal lines for slow-motion stepping down from the vintage car or horse.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/eNSkhTmLO7s/hqdefault.jpg" alt="Azeem-O-Shaan Shahenshah artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Azeem-O-Shaan Shahenshah</h3>
-          <p class="song-artist">Jodhaa Akbar · A.R. Rahman</p>
-          <span class="song-vibe-tag">Cinematic Brass</span>
-        </div>
-        <button class="play-trigger-btn" data-video="eNSkhTmLO7s" data-title="Azeem-O-Shaan Shahenshah" aria-label="Play Azeem-O-Shaan Shahenshah">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/gve9u4vQWqI/hqdefault.jpg" alt="Mangalayam artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Mangalayam</h3>
-          <p class="song-artist">Saathiya · A.R. Rahman</p>
-          <span class="song-vibe-tag">Traditional Soul</span>
-        </div>
-        <button class="play-trigger-btn" data-video="gve9u4vQWqI" data-title="Mangalayam" aria-label="Play Mangalayam">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/4h1WFyOQv0Y/hqdefault.jpg" alt="Jashn-E-Bahaara artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Jashn-E-Bahaara</h3>
-          <p class="song-artist">Javed Ali · Jodhaa Akbar</p>
-          <span class="song-vibe-tag">Romantic Grandeur</span>
-        </div>
-        <button class="play-trigger-btn" data-video="4h1WFyOQv0Y" data-title="Jashn-E-Bahaara" aria-label="Play Jashn-E-Bahaara">▶</button>
-      </article>
+  <div class="content-body">
+    <h2>Match the Song to the Edit</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Format</th><th>Typical length</th><th>What the song needs</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Instagram reel</td><td>15–60 seconds</td><td>A hook or drop within the first few seconds. Use one section of the song, not the whole track.</td></tr>
+          <tr><td>Teaser</td><td>1–2 minutes</td><td>A slow build to one big moment. Orchestral or Sufi tracks work well.</td></tr>
+          <tr><td>Highlight film</td><td>3–8 minutes</td><td>Two or three songs: a cinematic opening, a dance middle and an emotional close.</td></tr>
+          <tr><td>Full wedding film</td><td>30 minutes and up</td><td>Follow the event in order, using the real music from the day wherever the audio is clean.</td></tr>
+        </tbody>
+      </table>
     </div>
-  </section>
+  </div>
 
-  <!-- Style 2: Street Dancing & Confetti Explosions -->
-  <section class="curated-category">
-    <h2 class="category-heading">2. High-Octane Dancing & Reel Drops</h2>
-    <p class="category-desc">Heavy percussions, fast tempo cuts, and bass drops perfect for quick-cut 30 to 60-second Instagram reels.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/udra3Mfw2oo/hqdefault.jpg" alt="London Thumakda artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">London Thumakda</h3>
-          <p class="song-artist">Queen · Amit Trivedi</p>
-          <span class="song-vibe-tag">Dhol Peak</span>
-        </div>
-        <button class="play-trigger-btn" data-video="udra3Mfw2oo" data-title="London Thumakda" aria-label="Play London Thumakda">▶</button>
-      </article>
+  {groups.map((g) => (
+    <section class="curated-category">
+      <h2 class="category-heading">{g.heading}</h2>
+      <p class="category-desc">{g.desc}</p>
+      <div class="song-cards-grid">
+        {g.songs.map((s) => (
+          <article class="editorial-song-card">
+            <div class="song-thumb-box">
+              <img class="song-thumb-img" src={`https://i.ytimg.com/vi/${s.video}/hqdefault.jpg`} alt={`${s.name}, ${s.film}`} loading="lazy" width="480" height="360" />
+            </div>
+            <div class="song-info">
+              <h3 class="song-name">{s.name}</h3>
+              <p class="song-artist">{s.film} · {s.artist}</p>
+              <span class="song-vibe-tag">{s.vibe}</span>
+            </div>
+            <button class="play-trigger-btn" data-video={s.video} data-title={`${s.name} — ${s.film}`} aria-label={`Play ${s.name}`}>▶</button>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/k4yXQkG2s1E/hqdefault.jpg" alt="Kala Chashma artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Kala Chashma</h3>
-          <p class="song-artist">Baar Baar Dekho · Badshah</p>
-          <span class="song-vibe-tag">Viral Reel Drop</span>
-        </div>
-        <button class="play-trigger-btn" data-video="k4yXQkG2s1E" data-title="Kala Chashma" aria-label="Play Kala Chashma">▶</button>
-      </article>
+  <div class="content-body">
+    <h2>Which Song for Which Shot</h2>
+    <ul>
+      <li><strong>The groom on the ghodi, in slow motion:</strong> an orchestral or choral track (<em>Azeem-O-Shaan Shahenshah</em>). Slow motion needs music with room to breathe.</li>
+      <li><strong>Dhol close-ups and the dance circle:</strong> cut on the dhol beat itself. <em>London Thumakda</em> has percussion you can cut to.</li>
+      <li><strong>Friends' group dance:</strong> a song with a known hook step (<em>Kala Chashma</em>), so the edit can land on the step.</li>
+      <li><strong>The Milni and family hugs at the gate:</strong> drop the dance music. A soft track or the natural sound of the moment works better.</li>
+    </ul>
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/LYEqeUr-158/hqdefault.jpg" alt="Sauda Khara Khara artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Sauda Khara Khara</h3>
-          <p class="song-artist">Good Newwz · Diljit Dosanjh</p>
-          <span class="song-vibe-tag">Dance-Floor Fire</span>
-        </div>
-        <button class="play-trigger-btn" data-video="LYEqeUr-158" data-title="Sauda Khara Khara" aria-label="Play Sauda Khara Khara">▶</button>
-      </article>
-    </div>
-  </section>
+    <h2>Editing Tips That Make Baraat Footage Work</h2>
+    <ul>
+      <li><strong>Cut on the beat, not between beats.</strong> Mark the beats on your timeline first, then place the cuts. Dance footage cut off the beat looks out of sync even when it isn't.</li>
+      <li><strong>Keep some real sound.</strong> A few seconds of the live dhol, the band or a cheer from the crowd between music sections makes the film feel like the actual day.</li>
+      <li><strong>Use good-quality audio.</strong> Use a properly licensed, high-quality copy of the song. Low-quality rips lose the bass of the dhol, which is the part that matters most.</li>
+    </ul>
+  </div>
 
-  <!-- Music Licensing Guidance for Wedding Videographers -->
   <section class="editorial-pro-tips">
-    <h3 class="tips-title">Important: Music Licensing & Copyright Guidance for Creators</h3>
+    <h3 class="tips-title">Copyright: What Actually Happens When You Post</h3>
     <div class="tips-copy">
-      <p><strong>1. YouTube Content ID:</strong> If you upload a wedding video to YouTube containing commercial Bollywood songs, the automated Content ID system will identify the recording. In most cases, the music label allows the video to remain live, but places ads on it and claims the monetization rights.</p>
-      <p><strong>2. Instagram Reels vs. Long-form Edits:</strong> For Instagram and Facebook reels, selecting songs directly from the official Instagram In-App Music Library ensures your audio won't be muted or taken down due to platform licensing agreements.</p>
-      <p><strong>3. Commercial Filmmaker Deliverables:</strong> If you are a professional wedding cinematographer delivering files directly to clients on USB drives or private cloud links, client personal playback is protected. However, if using the film in your public studio portfolio, consider licensed indie tracks or instrumental covers to avoid takedowns. Explore our curated rotations to <a href="/playlists/" style="color:var(--gold);text-decoration:underline;">find songs by baraat phase</a>.</p>
+      <p><strong>1. YouTube detects the song.</strong> Film songs are registered with YouTube's Content ID system, so a wedding video using one will usually receive a copyright claim. What happens next is the label's choice: the video may stay up with ads, be restricted in some countries, or be blocked. A claim is not a copyright strike. Strikes come from formal takedown requests and count against your channel. (<a href="https://support.google.com/youtube/answer/6013276" rel="noopener" target="_blank" style="color:var(--gold);text-decoration:underline;">YouTube: Content ID claims</a>)</p>
+      <p><strong>2. Instagram's music depends on your account.</strong> Songs picked from Instagram's own music library are licensed for use in your Reels and Stories. If your account can't access that library, Instagram offers Meta's Sound Collection instead: royalty-free tracks cleared for commercial use, without Bollywood songs. (<a href="https://help.instagram.com/402084904469945" rel="noopener" target="_blank" style="color:var(--gold);text-decoration:underline;">Instagram Help Center</a>)</p>
+      <p><strong>3. Business use needs a licence.</strong> If a video advertises a videography business, publishing a film song in it is a commercial use. Use licensed or royalty-free music for portfolios and ads. This is general information, not legal advice.</p>
     </div>
   </section>
 
-  <!-- FAQ Section -->
   <section class="faq-section">
     <h2 class="faq-heading">Frequently Asked Questions: Wedding Video Music</h2>
-    
-    <div class="faq-item">
-      <h3 class="faq-q">Can a couple upload their wedding film to YouTube without getting strikes?</h3>
-      <p class="faq-a">A copyright claim is not a copyright strike. Commercial Bollywood songs usually receive claims, meaning the copyright holder monetizes the views. The video remains viewable for family and friends in over 95% of cases.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3 class="faq-q">What audio quality should be used for video editing?</h3>
-      <p class="faq-a">Always source high-bitrate uncompressed audio (320kbps MP3 or 24-bit WAV) rather than low-quality web rips to ensure the low-end dhol frequencies sound punchy on home theater speakers.</p>
-    </div>
+    {faqs.map((f) => (
+      <div class="faq-item">
+        <h3 class="faq-q">{f.q}</h3>
+        <p class="faq-a">{f.a}</p>
+      </div>
+    ))}
   </section>
 </ArticleLayout>

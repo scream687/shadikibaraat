@@ -2,72 +2,94 @@
 // src/pages/old-hindi-baraat-songs.astro
 import ArticleLayout from '../layouts/ArticleLayout.astro';
 
+const URL = 'https://shadikibaraat.com/old-hindi-baraat-songs/';
+
+const groups = [
+  {
+    heading: '1. 90s Bollywood Wedding Anthems',
+    desc: 'The decade of big family films and wedding songs that both families still know word for word.',
+    songs: [
+      { name: 'Mehndi Laga Ke Rakhna', artist: 'Lata Mangeshkar · Udit Narayan', film: 'DDLJ (1995)', vibe: '1995 Classic', video: '-bNwqXvMuB8' },
+      { name: 'Saajanji Ghar Aaye', artist: 'Kumar Sanu · Alka Yagnik', film: 'KKHH (1998)', vibe: '1998 Classic', video: 'ktZ3TNVX7DE' },
+      { name: 'Didi Tera Devar Deewana', artist: 'Lata Mangeshkar · S.P.B.', film: 'HAHK (1994)', vibe: '1994 Anthem', video: 'L3NqayTUDHI' },
+      { name: 'Gur Naalo Ishq Mitha', artist: 'Bally Sagoo · Malkit Singh', film: '90s Indi-pop', vibe: '90s Indi-Pop', video: '_rGz16v3CUM' },
+    ],
+  },
+  {
+    heading: '2. Classics from the 50s to the 70s',
+    desc: 'The brass-band standards that have played at baraats for generations.',
+    songs: [
+      { name: 'Aaj Mere Yaar Ki Shaadi Hai', artist: 'Mohammed Rafi', film: 'Aadmi Sadak Ka (1977)', vibe: '1977 Masterpiece', video: '3MaIB3hIxVQ' },
+      { name: 'Le Jayenge Le Jayenge', artist: 'Kishore Kumar · Asha Bhosle', film: 'Chor Machaye Shor (1974)', vibe: '1974 Classic', video: 'naWvNJ0MuUY' },
+      { name: 'Yeh Desh Hai Veer Jawanon Ka', artist: 'Mohammed Rafi · Balbir', film: 'Naya Daur (1957)', vibe: 'Brass Band Staple', video: 'dwds2PmPPvE' },
+      { name: 'Baharon Phool Barsao', artist: 'Mohammed Rafi', film: 'Suraj (1966)', vibe: 'Golden Nostalgia', video: 'yge3971TZ0k' },
+    ],
+  },
+];
+
+const faqs = [
+  {
+    q: 'Which old Hindi songs are played at a baraat?',
+    a: "The most familiar are Aaj Mere Yaar Ki Shaadi Hai (1977), Le Jayenge Le Jayenge (1974), Yeh Desh Hai Veer Jawanon Ka (1957) and Baharon Phool Barsao (1966). From the 90s, Didi Tera Devar Deewana (1994), Mehndi Laga Ke Rakhna (1995) and Saajanji Ghar Aaye (1998) get every generation on the floor.",
+  },
+  {
+    q: 'Which 90s Bollywood songs are must-plays for a baraat?',
+    a: "Didi Tera Devar Deewana (Hum Aapke Hain Koun..!), Mehndi Laga Ke Rakhna (DDLJ), Saajanji Ghar Aaye (Kuch Kuch Hota Hai) and Gur Naalo Ishq Mitha are the 90s songs that bring older relatives and younger guests into the same circle.",
+  },
+  {
+    q: 'Which old song is played when the baraat arrives?',
+    a: "Baharon Phool Barsao, from Suraj (1966), is a long-time favourite for the baraat's welcome. Its opening line asks the spring to shower flowers because the beloved has arrived, which suits the moment the groom reaches the gate.",
+  },
+  {
+    q: 'Why do brass bands still play Yeh Desh Hai Veer Jawanon Ka at weddings?',
+    a: "Its marching rhythm and simple, loud melody suit a brass band on the move, and almost everyone knows it. Wedding bands across North India have kept it in their repertoire for decades, so for many families it is simply the sound of a baraat.",
+  },
+  {
+    q: 'Can older Hindi songs keep the energy high at a modern wedding?',
+    a: "Yes, if you place them well. Play two or three classics back to back in the middle of the procession, between modern tracks. A familiar chorus gets the whole crowd singing, which lifts the energy more than one more new song would.",
+  },
+];
+
 const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
+  '@context': 'https://schema.org',
+  '@graph': [
     {
-      "@type": "Article",
-      "headline": "Old Hindi Baraat Songs and 90s Wedding Favourites",
-      "description": "A curated collection of genuine vintage 70s, 80s, and 90s Bollywood baraat songs that keep uncles and families dancing.",
-      "url": "https://shadikibaraat.com/old-hindi-baraat-songs/",
-      "image": "https://shadikibaraat.com/og/og-home.jpg",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Shadi Ki Baraat",
-        "url": "https://shadikibaraat.com/"
-      }
+      '@type': 'Article',
+      headline: 'Old Hindi Baraat Songs and 90s Wedding Favourites',
+      description: 'Old Hindi baraat songs from the 1950s to the 1990s, grouped by decade, with advice on where to play them in the procession.',
+      dateModified: '2026-11-29',
+      url: URL,
+      image: 'https://shadikibaraat.com/og/og-home.jpg',
+      publisher: { '@type': 'Organization', name: 'Shadi Ki Baraat', url: 'https://shadikibaraat.com/' },
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://shadikibaraat.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Songs",
-          "item": "https://shadikibaraat.com/songs/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Old Hindi Baraat Songs",
-          "item": "https://shadikibaraat.com/old-hindi-baraat-songs/"
-        }
-      ]
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://shadikibaraat.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Playlists', item: 'https://shadikibaraat.com/playlists/' },
+        { '@type': 'ListItem', position: 3, name: 'Old Hindi Baraat Songs', item: URL },
+      ],
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which 90s Bollywood songs are must-plays for a baraat?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "'Didi Tera Devar Deewana' (Hum Aapke Hain Koun..!), 'Mehndi Laga Ke Rakhna' (DDLJ), 'Saajanji Ghar Aaye' (KKHH), and 'Gur Naalo Ishq Mitha' are essential 90s tracks that bring both older relatives and youth together."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why are vintage Bollywood tracks played during the baraat procession?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Vintage Hindi tracks like 'Aaj Mere Yaar Ki Shaadi Hai' anchor Phase 4 ('Uncle Era'). They give senior family members an opportunity to dance to the songs of their own youth before modern EDM and DJ bass drops take over."
-          }
-        }
-      ]
-    }
-  ]
+      '@type': 'ItemList',
+      name: 'Old Hindi Baraat Songs',
+      itemListElement: groups.flatMap((g) => g.songs).map((s, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: { '@type': 'MusicRecording', name: s.name, byArtist: { '@type': 'Person', name: s.artist }, url: `https://www.youtube.com/watch?v=${s.video}` },
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    },
+  ],
 };
 ---
 
 <ArticleLayout
-  title="Old Hindi Baraat Songs: Classic Bollywood Wedding Playlist | Shadi Ki Baraat"
-  description="Explore genuine old Hindi baraat songs and 90s Bollywood wedding classics. Timeless retro anthems for uncles, elders, and nostalgic dance processions."
+  title="Old Hindi Baraat Songs: 90s & Classic Wedding Songs | Shadi Ki Baraat"
+  description="Old Hindi baraat songs from the 50s to the 90s, by decade: Aaj Mere Yaar Ki Shaadi Hai, Didi Tera Devar Deewana and more, with when to play them."
   badge="RETRO WEDDING CLASSICS"
   jsonLd={jsonLd}
 >
@@ -75,143 +97,80 @@ const jsonLd = {
     <p class="article-badge">Curated Collection · Retro Bollywood Gold</p>
     <h1 class="article-title">Old Hindi Baraat Songs and 90s Wedding Favourites</h1>
     <p class="article-lead">
-      Before auto-tune, mobile phones, and pyrotechnics, Indian wedding processions ran on acoustic brass, live dholak, and songs whose choruses every single guest knew by heart. If you want to satisfy uncles, elder aunts, and lovers of timeless melody, here is our definitive curated collection. To search and filter through the complete library, you can <a href="/songs/">browse all baraat songs</a> across all eras.
+      <strong>The old Hindi songs that still work at a baraat are the ones every generation can sing:</strong> <em>Aaj Mere Yaar Ki Shaadi Hai</em>, <em>Le Jayenge Le Jayenge</em> and <em>Baharon Phool Barsao</em> from the 50s to the 70s, and <em>Didi Tera Devar Deewana</em> and <em>Mehndi Laga Ke Rakhna</em> from the 90s. Below they are grouped by era, with a decade guide and advice on where to place them in the procession. For the whole procession in order, see the <a href="/playlists/">baraat songs list</a>.
     </p>
   </header>
 
-  <!-- Section 1: The 90s Golden Era -->
-  <section class="curated-category">
-    <h2 class="category-heading">1. 90s Bollywood Wedding Anthems</h2>
-    <p class="category-desc">The golden decade of family romances, Sooraj Barjatya blockbusters, and iconic wedding hooks.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/-bNwqXvMuB8/hqdefault.jpg" alt="Mehndi Laga Ke Rakhna artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Mehndi Laga Ke Rakhna</h3>
-          <p class="song-artist">Lata Mangeshkar · Udit Narayan · DDLJ (1995)</p>
-          <span class="song-vibe-tag">1995 Classic</span>
-        </div>
-        <button class="play-trigger-btn" data-video="-bNwqXvMuB8" data-title="Mehndi Laga Ke Rakhna — DDLJ" aria-label="Play Mehndi Laga Ke Rakhna">▶</button>
-      </article>
+  {groups.map((g) => (
+    <section class="curated-category">
+      <h2 class="category-heading">{g.heading}</h2>
+      <p class="category-desc">{g.desc}</p>
+      <div class="song-cards-grid">
+        {g.songs.map((s) => (
+          <article class="editorial-song-card">
+            <div class="song-thumb-box">
+              <img class="song-thumb-img" src={`https://i.ytimg.com/vi/${s.video}/hqdefault.jpg`} alt={`${s.name}, ${s.film}`} loading="lazy" width="480" height="360" />
+            </div>
+            <div class="song-info">
+              <h3 class="song-name">{s.name}</h3>
+              <p class="song-artist">{s.artist} · {s.film}</p>
+              <span class="song-vibe-tag">{s.vibe}</span>
+            </div>
+            <button class="play-trigger-btn" data-video={s.video} data-title={`${s.name} — ${s.film}`} aria-label={`Play ${s.name}`}>▶</button>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/ktZ3TNVX7DE/hqdefault.jpg" alt="Saajanji Ghar Aaye artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Saajanji Ghar Aaye</h3>
-          <p class="song-artist">Kumar Sanu · Alka Yagnik · KKHH (1998)</p>
-          <span class="song-vibe-tag">1998 Classic</span>
-        </div>
-        <button class="play-trigger-btn" data-video="ktZ3TNVX7DE" data-title="Saajanji Ghar Aaye — KKHH" aria-label="Play Saajanji Ghar Aaye">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/L3NqayTUDHI/hqdefault.jpg" alt="Didi Tera Devar Deewana artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Didi Tera Devar Deewana</h3>
-          <p class="song-artist">Lata Mangeshkar · S.P.B. · HAHK (1994)</p>
-          <span class="song-vibe-tag">1994 Anthem</span>
-        </div>
-        <button class="play-trigger-btn" data-video="L3NqayTUDHI" data-title="Didi Tera Devar Deewana — HAHK" aria-label="Play Didi Tera Devar Deewana">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/_rGz16v3CUM/hqdefault.jpg" alt="Gur Naalo Ishq Mitha artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Gur Naalo Ishq Mitha</h3>
-          <p class="song-artist">Bally Sagoo · Malkit Singh (1998)</p>
-          <span class="song-vibe-tag">90s Indi-Pop</span>
-        </div>
-        <button class="play-trigger-btn" data-video="_rGz16v3CUM" data-title="Gur Naalo Ishq Mitha — Bally Sagoo" aria-label="Play Gur Naalo Ishq Mitha">▶</button>
-      </article>
+  <div class="content-body">
+    <h2>Old Baraat Songs by Decade</h2>
+    <p>Each era brings something different to the procession. This is how the songs on this page divide up:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Decade</th><th>Songs</th><th>What it brings to the baraat</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1950s</td><td>Yeh Desh Hai Veer Jawanon Ka (1957)</td><td>A marching rhythm made for brass bands, the classic sound of the street procession</td></tr>
+          <tr><td>1960s</td><td>Baharon Phool Barsao (1966)</td><td>A slower welcome song for the moment the baraat reaches the gate</td></tr>
+          <tr><td>1970s</td><td>Le Jayenge Le Jayenge (1974), Aaj Mere Yaar Ki Shaadi Hai (1977)</td><td>Songs written about weddings, which friends and elders sing at full volume</td></tr>
+          <tr><td>1990s</td><td>Didi Tera Devar Deewana (1994), Mehndi Laga Ke Rakhna (1995), Saajanji Ghar Aaye (1998)</td><td>Family-film wedding songs that today's parents grew up with</td></tr>
+        </tbody>
+      </table>
     </div>
-  </section>
 
-  <!-- Section 2: 70s & 80s Vintage Classics -->
-  <section class="curated-category">
-    <h2 class="category-heading">2. Vintage 70s & 80s Procession Standards</h2>
-    <p class="category-desc">The authentic street-brass tracks that defined the baraat soundscape for multiple generations.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/3MaIB3hIxVQ/hqdefault.jpg" alt="Aaj Mere Yaar Ki Shaadi Hai artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Aaj Mere Yaar Ki Shaadi Hai</h3>
-          <p class="song-artist">Mohammed Rafi · Deven Verma · Aadmi Sadak Ka (1977)</p>
-          <span class="song-vibe-tag">1977 Masterpiece</span>
-        </div>
-        <button class="play-trigger-btn" data-video="3MaIB3hIxVQ" data-title="Aaj Mere Yaar Ki Shaadi Hai — Mohd Rafi" aria-label="Play Aaj Mere Yaar Ki Shaadi Hai">▶</button>
-      </article>
+    <h2>Why Brass Bands Still Play These Songs</h2>
+    <p>
+      A North Indian wedding band plays live, on the move, with trumpets, clarinets and drums. Songs with strong, simple melodies carry over street noise and are easy to play in a band arrangement. That's why the band's repertoire leans on older film songs, while the DJ truck plays the newer ones. When you brief the band, ask which of these they play. Most bands have their own standard set, and it's better to choose from that than to request a song they have never rehearsed.
+    </p>
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/naWvNJ0MuUY/hqdefault.jpg" alt="Le Jayenge Le Jayenge artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Le Jayenge Le Jayenge</h3>
-          <p class="song-artist">Kishore Kumar · Asha Bhosle · Chor Machaye Shor (1974)</p>
-          <span class="song-vibe-tag">1974 Classic</span>
-        </div>
-        <button class="play-trigger-btn" data-video="naWvNJ0MuUY" data-title="Le Jayenge Le Jayenge — Kishore Kumar" aria-label="Play Le Jayenge Le Jayenge">▶</button>
-      </article>
+    <h2>Where to Place Old Songs in the Procession</h2>
+    <ul>
+      <li><strong>At the start:</strong> one classic, such as <em>Aaj Mere Yaar Ki Shaadi Hai</em>, as the baraat sets off. The groom's friends know it, and it tells everyone the procession has begun.</li>
+      <li><strong>In the middle:</strong> a block of two or three 90s songs. On this site that's Phase 4, the Uncle Era, when the elders take over the dance floor.</li>
+      <li><strong>At the gate:</strong> <em>Baharon Phool Barsao</em> or <em>Mehndi Laga Ke Rakhna</em> for the welcome and the Milni, when the music needs to be softer.</li>
+    </ul>
+    <p>
+      A tip that works at almost every wedding: ask the grandparents and the oldest uncle for one song each in advance. Playing their request during the procession means a great deal to them, and it gives the photographer the shots families treasure most.
+    </p>
+  </div>
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/dwds2PmPPvE/hqdefault.jpg" alt="Yeh Desh Hai Veer Jawanon Ka artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Yeh Desh Hai Veer Jawanon Ka</h3>
-          <p class="song-artist">Mohammed Rafi · Balbir · Naya Daur (1957)</p>
-          <span class="song-vibe-tag">Brass Band Staple</span>
-        </div>
-        <button class="play-trigger-btn" data-video="dwds2PmPPvE" data-title="Yeh Desh Hai Veer Jawanon Ka — Naya Daur" aria-label="Play Yeh Desh Hai Veer Jawanon Ka">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/yge3971TZ0k/hqdefault.jpg" alt="Baharon Phool Barsao artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Baharoon Phool Barsao</h3>
-          <p class="song-artist">Mohammed Rafi · Suraj (1966)</p>
-          <span class="song-vibe-tag">Golden Nostalgia</span>
-        </div>
-        <button class="play-trigger-btn" data-video="yge3971TZ0k" data-title="Baharoon Phool Barsao — Suraj" aria-label="Play Baharoon Phool Barsao">▶</button>
-      </article>
-    </div>
-  </section>
-
-  <!-- Cultural Context: Phase 4 Uncle Era -->
   <section class="editorial-pro-tips">
     <h3 class="tips-title">Why the 90s Belong to "Phase 4: Uncle Era"</h3>
     <div class="tips-copy">
-      <p>In our seven-phase timeline, Phase 4 (around 8:30 PM) is officially designated <strong>Uncle Era</strong>. By this point, the procession has entered prime time. Senior family members who stayed reserved during the early steps take off their coats, loosen their collars, and make eye contact with the DJ.</p>
-      <p>This is where 90s Bollywood tracks like <em>Didi Tera Devar Deewana</em> and <em>Mehndi Laga Ke Rakhna</em> work pure magic. They provide the perfect musical bridge where grandchildren and elders share the same dance circle. To see the full progression, <a href="/songs/" style="color:var(--gold);text-decoration:underline;">browse all baraat songs</a> and explore all 140 curated records.</p>
+      <p>In our seven-phase timeline, Phase 4 (around 8:30 PM) is the <strong>Uncle Era</strong>. By then the procession is in full swing, and senior family members who held back early on take off their jackets and join in.</p>
+      <p>This is where 90s songs like <em>Didi Tera Devar Deewana</em> and <em>Mehndi Laga Ke Rakhna</em> work best. They bring grandchildren and elders into the same dance circle. Play the <a href="/playlists/" style="color:var(--gold);text-decoration:underline;">Uncle Era playlist</a>, or search every era in the <a href="/songs/" style="color:var(--gold);text-decoration:underline;">full Hindi shadi songs list</a>.</p>
     </div>
   </section>
 
-  <!-- FAQ Section -->
   <section class="faq-section">
-    <h2 class="faq-heading">Frequently Asked Questions: Vintage & 90s Baraat Music</h2>
-    
-    <div class="faq-item">
-      <h3 class="faq-q">Can older Hindi songs keep energy high during a modern wedding?</h3>
-      <p class="faq-a">Absolutely. High-tempo retro numbers like <em>Aaj Mere Yaar Ki Shaadi Hai</em> and 90s bhangra-pop like <em>Gur Naalo Ishq Mitha</em> carry an organic acoustic bounce that synthesizers cannot replicate. When placed in the middle of a modern DJ set, they create a universal sing-along peak.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3 class="faq-q">How should a DJ transition between retro classics and new Punjabi beats?</h3>
-      <p class="faq-a">A skilled wedding DJ uses live dhol fills or 8-count percussion sweeps to blend 90s Bollywood melodies directly into modern Punjabi basslines, preventing abrupt tempo clashes.</p>
-    </div>
+    <h2 class="faq-heading">Frequently Asked Questions: Old & 90s Baraat Songs</h2>
+    {faqs.map((f) => (
+      <div class="faq-item">
+        <h3 class="faq-q">{f.q}</h3>
+        <p class="faq-a">{f.a}</p>
+      </div>
+    ))}
   </section>
 </ArticleLayout>

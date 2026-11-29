@@ -2,72 +2,104 @@
 // src/pages/baraat-entry-songs-for-groom.astro
 import ArticleLayout from '../layouts/ArticleLayout.astro';
 
+const URL = 'https://shadikibaraat.com/baraat-entry-songs-for-groom/';
+
+const groups = [
+  {
+    heading: '1. Grand Royal Entries',
+    desc: 'Majestic horns, shehnai and choral anthems for a slow, regal arrival on the ghodi or in a vintage car.',
+    songs: [
+      { name: 'Dulhe Ka Sehra', artist: 'Nusrat Fateh Ali Khan', film: 'Dhadkan', vibe: 'Classic Royal', video: '8uUhxTs3UUQ' },
+      { name: 'Azeem-O-Shaan Shahenshah', artist: 'Mohd Aslam', film: 'Jodhaa Akbar', vibe: 'Cinematic Brass', video: 'eNSkhTmLO7s' },
+      { name: 'Mangalayam', artist: 'KK · O.S. Arun', film: 'Saathiya', vibe: 'Sacred Chants', video: 'gve9u4vQWqI' },
+      { name: 'Jashn-E-Bahaara', artist: 'Javed Ali', film: 'Jodhaa Akbar', vibe: 'Sufi Elegance', video: '4h1WFyOQv0Y' },
+    ],
+  },
+  {
+    heading: '2. High-Energy Dance Arrivals',
+    desc: 'Dhol drops and big choruses for when the groom arrives already dancing with his friends.',
+    songs: [
+      { name: 'Tenu Leke', artist: 'Sonu Nigam', film: 'Salaam-E-Ishq', vibe: 'Baraat Anthem', video: 'Cu3QpWEfqgg' },
+      { name: 'Saajanji Ghar Aaye', artist: 'Kumar Sanu', film: 'Kuch Kuch Hota Hai', vibe: '90s Nostalgia', video: 'ktZ3TNVX7DE' },
+      { name: 'Ainvayi Ainvayi', artist: 'Sunidhi Chauhan', film: 'Band Baaja Baaraat', vibe: 'Wedding Groove', video: 'uvf0bsywl4A' },
+      { name: 'Gallan Goodiyaan', artist: 'Shankar Mahadevan', film: 'Dil Dhadakne Do', vibe: 'Family Celebration', video: 'jCEdTq3j-0U' },
+    ],
+  },
+  {
+    heading: '3. Contemporary & Swag Hits',
+    desc: 'Modern basslines and sunglasses-on swagger for a groom who wants the entry to feel like a music video.',
+    songs: [
+      { name: 'Kala Chashma', artist: 'Amar Arshi · Badshah', film: 'Baar Baar Dekho', vibe: 'Prime Swag', video: 'k4yXQkG2s1E' },
+      { name: 'Ban Ja Rani', artist: 'Guru Randhawa', film: 'Tumhari Sulu', vibe: 'Smooth Charmer', video: 'GwbrE069v_U' },
+      { name: 'Morni Banke', artist: 'Guru Randhawa', film: 'Badhaai Ho', vibe: 'Dance Floor Ready', video: 'MhgURCPNoD0' },
+      { name: 'Mehendi Laga Ke Rakhna', artist: 'Lata Mangeshkar · Udit Narayan', film: 'DDLJ', vibe: 'Evergreen Gold', video: '-bNwqXvMuB8' },
+    ],
+  },
+];
+
+const faqs = [
+  {
+    q: 'What is the best song for a groom entry at an Indian wedding?',
+    a: "It depends on the entry. For a royal, traditional arrival, Azeem-O-Shaan Shahenshah and Dulhe Ka Sehra are the classic choices. For a high-energy entry with friends, Tenu Leke and Kala Chashma work best. Pick the style first, then the song.",
+  },
+  {
+    q: 'How long should a groom entry song last?',
+    a: "Plan for one full song, about 3 to 4 minutes, from the moment the groom is visible to the moment he reaches the stage or mandap. Have a second song cued, because arrivals almost always run longer than planned.",
+  },
+  {
+    q: 'When does the groom entry happen?',
+    a: "The groom entry comes at the end of the baraat. The procession reaches the venue gate, the bride's family welcomes it with aarti and the Milni, and then the groom walks in. In many weddings the jaimala (garland exchange) follows straight after.",
+  },
+  {
+    q: 'Should groom entry songs have live dhol?',
+    a: "Live dhol makes any entry louder and more festive, but the dhol players and the DJ need to agree on who leads. A common approach is for the dhol to play only during the song's percussion breaks, so the vocals are not drowned out.",
+  },
+  {
+    q: 'Should we choose old or new songs for the groom entry?',
+    a: "Mix them. A familiar older song such as Mehendi Laga Ke Rakhna gets the elders singing, and a newer track such as Kala Chashma gets the cousins dancing. Many families play one of each: a classic as the groom appears and a modern hit as he reaches the stage.",
+  },
+];
+
 const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
+  '@context': 'https://schema.org',
+  '@graph': [
     {
-      "@type": "Article",
-      "headline": "Baraat Entry Songs for Groom: Hindi Wedding Playlist",
-      "description": "Curated Hindi groom entry songs for an unforgettable wedding arrival. Royal brass marches, high-energy dance tracks, and modern Bollywood anthems.",
-      "url": "https://shadikibaraat.com/baraat-entry-songs-for-groom/",
-      "image": "https://shadikibaraat.com/og/og-home.jpg",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Shadi Ki Baraat",
-        "url": "https://shadikibaraat.com/"
-      }
+      '@type': 'Article',
+      headline: 'Baraat Entry Songs for the Groom',
+      description: 'Hindi groom entry songs for the wedding arrival, grouped by entry style: royal, dance and modern swag, with timing and planning advice.',
+      dateModified: '2026-11-29',
+      url: URL,
+      image: 'https://shadikibaraat.com/og/og-home.jpg',
+      publisher: { '@type': 'Organization', name: 'Shadi Ki Baraat', url: 'https://shadikibaraat.com/' },
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://shadikibaraat.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Playlists",
-          "item": "https://shadikibaraat.com/playlists/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Groom Entry Songs",
-          "item": "https://shadikibaraat.com/baraat-entry-songs-for-groom/"
-        }
-      ]
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://shadikibaraat.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Playlists', item: 'https://shadikibaraat.com/playlists/' },
+        { '@type': 'ListItem', position: 3, name: 'Groom Entry Songs', item: URL },
+      ],
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the best song for a groom entry at an Indian wedding?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Top groom entry anthems include 'Azeem-O-Shaan Shahenshah' for a royal, majestic arrival, 'Tenu Leke' for a high-energy dance entry, and 'Dulhe Ka Sehra' for a heartfelt traditional procession."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long should a groom entry song last?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The ideal duration for a groom's entry sequence is between 2.5 to 3.5 minutes. This gives enough time for the procession to reach the venue gate without losing momentum."
-          }
-        }
-      ]
-    }
-  ]
+      '@type': 'ItemList',
+      name: 'Baraat Entry Songs for the Groom',
+      itemListElement: groups.flatMap((g) => g.songs).map((s, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: { '@type': 'MusicRecording', name: s.name, byArtist: { '@type': 'Person', name: s.artist }, url: `https://www.youtube.com/watch?v=${s.video}` },
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    },
+  ],
 };
 ---
 
 <ArticleLayout
   title="Baraat Entry Songs for Groom: Hindi Wedding Playlist | Shadi Ki Baraat"
-  description="Curated Hindi groom entry songs for an unforgettable wedding arrival. From royal brass entries to high-energy Bollywood dance tracks in an ad-free interface."
+  description="Hindi groom entry songs by style: royal, dance and modern swag. Plus how long the entry takes, ghodi vs car, and a ready song order. Play them ad-free."
   badge="GROOM ARRIVAL SPECIAL"
   jsonLd={jsonLd}
 >
@@ -75,200 +107,89 @@ const jsonLd = {
     <p class="article-badge">Curated Collection · Wedding Music Guide</p>
     <h1 class="article-title">Baraat Entry Songs for the Groom</h1>
     <p class="article-lead">
-      The groom's arrival sets the emotional temperature for the entire wedding night. Whether you are arriving on a decorated mare, a vintage convertible, or dancing your way through the crowd with your brothers, here are the top curated Hindi groom entry songs grouped by style. For the ceremony at home before the baraat leaves, see our <a href="/sehra-bandi-songs/">sehra bandi songs</a>. When you're ready for the full procession, you can <a href="/playlists/">explore the full baraat playlist</a> across all seven phases.
+      <strong>The best groom entry song depends on how he arrives.</strong> A slow, royal arrival on the ghodi suits orchestral songs like <em>Azeem-O-Shaan Shahenshah</em>. A dancing arrival with friends needs a big chorus like <em>Tenu Leke</em>, and a modern entry calls for swag tracks like <em>Kala Chashma</em>. Below are 12 songs grouped by entry style, plus timing and a ready song order. For the ceremony at home before the baraat leaves, see our <a href="/sehra-bandi-songs/">sehra bandi songs</a>.
     </p>
   </header>
 
-  <!-- Group 1: Royal & Grand Entries -->
-  <section class="curated-category">
-    <h2 class="category-heading">1. Grand Royal Entries</h2>
-    <p class="category-desc">Majestic horns, traditional shehnai, and celebratory choral anthems for a timeless regal entrance.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/8uUhxTs3UUQ/hqdefault.jpg" alt="Dulhe Ka Sehra artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Dulhe Ka Sehra</h3>
-          <p class="song-artist">Nusrat Fateh Ali Khan · Dhadkan</p>
-          <span class="song-vibe-tag">Classic Royal</span>
-        </div>
-        <button class="play-trigger-btn" data-video="8uUhxTs3UUQ" data-title="Dulhe Ka Sehra — Nusrat Fateh Ali Khan" aria-label="Play Dulhe Ka Sehra">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/eNSkhTmLO7s/hqdefault.jpg" alt="Azeem-O-Shaan Shahenshah artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Azeem-O-Shaan Shahenshah</h3>
-          <p class="song-artist">Mohd Aslam · Jodhaa Akbar</p>
-          <span class="song-vibe-tag">Cinematic Brass</span>
-        </div>
-        <button class="play-trigger-btn" data-video="eNSkhTmLO7s" data-title="Azeem-O-Shaan Shahenshah — Jodhaa Akbar" aria-label="Play Azeem-O-Shaan Shahenshah">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/gve9u4vQWqI/hqdefault.jpg" alt="Mangalayam artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Mangalayam</h3>
-          <p class="song-artist">KK · O.S. Arun · Saathiya</p>
-          <span class="song-vibe-tag">Sacred Chants</span>
-        </div>
-        <button class="play-trigger-btn" data-video="gve9u4vQWqI" data-title="Mangalayam — Saathiya" aria-label="Play Mangalayam">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/4h1WFyOQv0Y/hqdefault.jpg" alt="Jashn-E-Bahaara artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Jashn-E-Bahaara</h3>
-          <p class="song-artist">Javed Ali · Jodhaa Akbar</p>
-          <span class="song-vibe-tag">Sufi Elegance</span>
-        </div>
-        <button class="play-trigger-btn" data-video="4h1WFyOQv0Y" data-title="Jashn-E-Bahaara — Javed Ali" aria-label="Play Jashn-E-Bahaara">▶</button>
-      </article>
+  <div class="content-body">
+    <h2>Choose the Entry Style First</h2>
+    <p>Most couples start with a favourite song and work backwards. It's easier the other way round: decide how the groom arrives, and the shortlist picks itself.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Entry style</th><th>Mood</th><th>Start with</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Royal, on the ghodi</td><td>Slow, grand, emotional</td><td>Azeem-O-Shaan Shahenshah, Dulhe Ka Sehra</td></tr>
+          <tr><td>Dancing with friends</td><td>Loud, fun, crowd sing-along</td><td>Tenu Leke, Gallan Goodiyaan</td></tr>
+          <tr><td>Modern, car or on foot</td><td>Swagger, a music-video feel</td><td>Kala Chashma, Ban Ja Rani</td></tr>
+          <tr><td>Family-first</td><td>Nostalgic, everyone joins in</td><td>Mehendi Laga Ke Rakhna, Saajanji Ghar Aaye</td></tr>
+        </tbody>
+      </table>
     </div>
-  </section>
+  </div>
 
-  <!-- Group 2: High-Energy Dance Arrivals -->
-  <section class="curated-category">
-    <h2 class="category-heading">2. High-Energy Dance Arrivals</h2>
-    <p class="category-desc">Heavy Punjabi dhol drops and explosive beats when the groom enters already dancing with his squad.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/Cu3QpWEfqgg/hqdefault.jpg" alt="Tenu Leke artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Tenu Leke</h3>
-          <p class="song-artist">Sonu Nigam · Salaam-E-Ishq</p>
-          <span class="song-vibe-tag">Baraat Anthem</span>
-        </div>
-        <button class="play-trigger-btn" data-video="Cu3QpWEfqgg" data-title="Tenu Leke — Salaam-E-Ishq" aria-label="Play Tenu Leke">▶</button>
-      </article>
+  {groups.map((g) => (
+    <section class="curated-category">
+      <h2 class="category-heading">{g.heading}</h2>
+      <p class="category-desc">{g.desc}</p>
+      <div class="song-cards-grid">
+        {g.songs.map((s) => (
+          <article class="editorial-song-card">
+            <div class="song-thumb-box">
+              <img class="song-thumb-img" src={`https://i.ytimg.com/vi/${s.video}/hqdefault.jpg`} alt={`${s.name}, ${s.film}`} loading="lazy" width="480" height="360" />
+            </div>
+            <div class="song-info">
+              <h3 class="song-name">{s.name}</h3>
+              <p class="song-artist">{s.artist} · {s.film}</p>
+              <span class="song-vibe-tag">{s.vibe}</span>
+            </div>
+            <button class="play-trigger-btn" data-video={s.video} data-title={`${s.name} — ${s.film}`} aria-label={`Play ${s.name}`}>▶</button>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/ktZ3TNVX7DE/hqdefault.jpg" alt="Saajanji Ghar Aaye artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Saajanji Ghar Aaye</h3>
-          <p class="song-artist">Kumar Sanu · Kuch Kuch Hota Hai</p>
-          <span class="song-vibe-tag">90s Nostalgia</span>
-        </div>
-        <button class="play-trigger-btn" data-video="ktZ3TNVX7DE" data-title="Saajanji Ghar Aaye — KKHH" aria-label="Play Saajanji Ghar Aaye">▶</button>
-      </article>
+  <div class="content-body">
+    <h2>Where the Groom Entry Fits in the Wedding</h2>
+    <p>
+      The groom entry is the end of the baraat, not the start. First the procession dances its way to the venue. At the gate, the bride's family receives the baraat with aarti, garlands and the <em>Milni</em>, where elders from both sides embrace. Only then does the groom walk in, and in many weddings the jaimala follows straight away. So the entry song plays to guests who have just finished an hour of dancing. Something they can sing along to works better than something they have to listen to. The <a href="/baraat-meaning/">baraat glossary</a> explains each of these steps.
+    </p>
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/uvf0bsywl4A/hqdefault.jpg" alt="Ainvayi Ainvayi artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Ainvayi Ainvayi</h3>
-          <p class="song-artist">Sunidhi Chauhan · Band Baaja Baaraat</p>
-          <span class="song-vibe-tag">Wedding Groove</span>
-        </div>
-        <button class="play-trigger-btn" data-video="uvf0bsywl4A" data-title="Ainvayi Ainvayi — BBB" aria-label="Play Ainvayi Ainvayi">▶</button>
-      </article>
+    <h2>Ghodi, Car or On Foot: What Changes</h2>
+    <ul>
+      <li><strong>On the ghodi:</strong> the band usually leads, so agree in advance which song they play as the groom appears. Keep heavy bass speakers a little away from the mare, because sudden loud noise can unsettle a horse.</li>
+      <li><strong>In a car:</strong> start the song as the door opens, not before. The first 15 seconds, when he steps out, are what everyone films.</li>
+      <li><strong>On foot with friends:</strong> pick a song with a known hook step. The whole group can do it together, and it looks rehearsed even when it isn't.</li>
+    </ul>
 
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/jCEdTq3j-0U/hqdefault.jpg" alt="Gallan Goodiyaan artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Gallan Goodiyaan</h3>
-          <p class="song-artist">Shankar Mahadevan · Dil Dhadakne Do</p>
-          <span class="song-vibe-tag">Family Celebration</span>
-        </div>
-        <button class="play-trigger-btn" data-video="jCEdTq3j-0U" data-title="Gallan Goodiyaan — DDD" aria-label="Play Gallan Goodiyaan">▶</button>
-      </article>
-    </div>
-  </section>
+    <h2>A Ready Song Order for a 10-Minute Arrival</h2>
+    <p>Here is one way to fill the final stretch, from the venue gate to the stage:</p>
+    <ol>
+      <li><strong>At the gate, during the Milni:</strong> <em>Mehendi Laga Ke Rakhna</em>. It's soft enough for the welcome and familiar enough that both families hum along.</li>
+      <li><strong>As the groom walks in:</strong> <em>Azeem-O-Shaan Shahenshah</em> for a royal entry, or <em>Tenu Leke</em> for a dancing one.</li>
+      <li><strong>Reaching the stage:</strong> <em>Kala Chashma</em> or <em>Gallan Goodiyaan</em>, so the friends' group gets one last dance before the jaimala.</li>
+    </ol>
+    <p>Most film songs run 3 to 5 minutes, so three songs covers about ten minutes. Keep a fourth ready in case the Milni runs long.</p>
+  </div>
 
-  <!-- Group 3: Contemporary & Swag Hits -->
-  <section class="curated-category">
-    <h2 class="category-heading">3. Contemporary & Swag Hits</h2>
-    <p class="category-desc">Modern basslines, sunglasses-on swagger, and urban Punjabi bangers.</p>
-    
-    <div class="song-cards-grid">
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/k4yXQkG2s1E/hqdefault.jpg" alt="Kala Chashma artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Kala Chashma</h3>
-          <p class="song-artist">Amar Arshi · Badshah · Baar Baar Dekho</p>
-          <span class="song-vibe-tag">Prime Swag</span>
-        </div>
-        <button class="play-trigger-btn" data-video="k4yXQkG2s1E" data-title="Kala Chashma — Baar Baar Dekho" aria-label="Play Kala Chashma">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/GwbrE069v_U/hqdefault.jpg" alt="Ban Ja Rani artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Ban Ja Rani</h3>
-          <p class="song-artist">Guru Randhawa · Tumhari Sulu</p>
-          <span class="song-vibe-tag">Smooth Charmer</span>
-        </div>
-        <button class="play-trigger-btn" data-video="GwbrE069v_U" data-title="Ban Ja Rani — Guru Randhawa" aria-label="Play Ban Ja Rani">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/MhgURCPNoD0/hqdefault.jpg" alt="Morni Banke artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Morni Banke</h3>
-          <p class="song-artist">Guru Randhawa · Badhaai Ho</p>
-          <span class="song-vibe-tag">Dance Floor Ready</span>
-        </div>
-        <button class="play-trigger-btn" data-video="MhgURCPNoD0" data-title="Morni Banke — Badhaai Ho" aria-label="Play Morni Banke">▶</button>
-      </article>
-
-      <article class="editorial-song-card">
-        <div class="song-thumb-box">
-          <img class="song-thumb-img" src="https://i.ytimg.com/vi/-bNwqXvMuB8/hqdefault.jpg" alt="Mehendi Laga Ke Rakhna artwork" loading="lazy" />
-        </div>
-        <div class="song-info">
-          <h3 class="song-name">Mehendi Laga Ke Rakhna</h3>
-          <p class="song-artist">Lata Mangeshkar · Udit Narayan · DDLJ</p>
-          <span class="song-vibe-tag">Evergreen Gold</span>
-        </div>
-        <button class="play-trigger-btn" data-video="-bNwqXvMuB8" data-title="Mehendi Laga Ke Rakhna — DDLJ" aria-label="Play Mehendi Laga Ke Rakhna">▶</button>
-      </article>
-    </div>
-  </section>
-
-  <!-- Practical Groom Entry Advice -->
   <section class="editorial-pro-tips">
     <h3 class="tips-title">Baraat Entry Strategy: Advice for Grooms & Planners</h3>
     <div class="tips-copy">
-      <p><strong>1. Timing is everything:</strong> Aim for a 2.5 to 3.5-minute music window from the moment the car doors open or the horse halts to when you step onto the venue carpet. Longer walks fatigue the crowd; shorter entries feel rushed.</p>
-      <p><strong>2. The Dhol-to-DJ Handoff:</strong> Brief your brass band and live dholis to stop exactly when the mobile DJ truck plays the primary chorus hook. A clash of live beats and recorded tracks ruins the grand entrance impact.</p>
-      <p><strong>3. Keep the energy flowing:</strong> After the groom entry, transition immediately to Phase 2 (Swagat & Dhol Beats). You can <a href="/playlists/" style="color:var(--gold);text-decoration:underline;">explore the full baraat playlist</a> to see how all seven phases progress seamlessly without awkward silences.</p>
+      <p><strong>1. Give the DJ a cue, not just a song:</strong> tell them the exact moment to start, such as "when the car door opens" or "when the Milni ends". Started on the cue, a good song lands; started early or late, the moment falls flat.</p>
+      <p><strong>2. Agree the dhol-to-DJ handoff:</strong> brief the dhol players and the DJ so they don't play over each other. Live beats clashing with a recorded track ruin the entrance.</p>
+      <p><strong>3. Keep the energy going:</strong> after the entry, carry on into the next phase. You can <a href="/playlists/" style="color:var(--gold);text-decoration:underline;">explore the full baraat playlist</a> to see how all seven phases run without awkward silences.</p>
     </div>
   </section>
 
-  <!-- FAQ Section -->
   <section class="faq-section">
     <h2 class="faq-heading">Frequently Asked Questions: Groom Entry Songs</h2>
-    
-    <div class="faq-item">
-      <h3 class="faq-q">What is the best song for a groom entry at an Indian wedding?</h3>
-      <p class="faq-a">For royal, traditional entries, <em>Azeem-O-Shaan Shahenshah</em> and <em>Dulhe Ka Sehra</em> are undisputed classics. For modern, energetic entries with the groomsmen, <em>Tenu Leke</em> and <em>Kala Chashma</em> generate maximum excitement.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3 class="faq-q">Should groom entry songs have live dhol accompaniment?</h3>
-      <p class="faq-a">Yes! A common technique is having live dholis play along with the song's primary percussive drops while the DJ manages the vocal tracks. Just ensure sound levels are balanced so vocals aren't drowned out.</p>
-    </div>
+    {faqs.map((f) => (
+      <div class="faq-item">
+        <h3 class="faq-q">{f.q}</h3>
+        <p class="faq-a">{f.a}</p>
+      </div>
+    ))}
   </section>
 </ArticleLayout>
