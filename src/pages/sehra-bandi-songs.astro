@@ -1,0 +1,163 @@
+---
+// src/pages/sehra-bandi-songs.astro
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import songsData from '../data/songs.json';
+
+const URL = 'https://shadikibaraat.com/sehra-bandi-songs/';
+const phase1 = songsData.phases[0];
+
+// Every YouTube ID below was checked against YouTube's oEmbed endpoint on 29 Nov 2026.
+const groups = [
+  {
+    heading: '1. While the Sehra Is Tied',
+    desc: 'The quiet, emotional stretch at home. Family gathers round, the elders bless the groom, and the sisters and bhabhis fuss over the sehra.',
+    songs: [
+      { name: 'Dulhe Ka Sehra', artist: 'Nusrat Fateh Ali Khan', film: 'Dhadkan (2000)', vibe: 'The sehra song', video: '8uUhxTs3UUQ' },
+      { name: 'Baharon Phool Barsao', artist: 'Mohammed Rafi', film: 'Suraj (1966)', vibe: 'Evergreen blessing', video: 'yge3971TZ0k' },
+      { name: 'Aaj Mere Yaar Ki Shaadi Hai', artist: 'Mohammed Rafi', film: 'Aadmi Sadak Ka (1977)', vibe: "Friends' anthem", video: '3MaIB3hIxVQ' },
+    ],
+  },
+  {
+    heading: '2. Ghodi Chadhi: Leaving Home',
+    desc: 'The groom steps out, mounts the mare and the band starts up. The mood turns from emotional to festive in a single song.',
+    songs: [
+      { name: 'Azeem-O-Shaan Shahenshah', artist: 'Mohammed Aslam · A. R. Rahman', film: 'Jodhaa Akbar (2008)', vibe: 'Royal mount', video: 'eNSkhTmLO7s' },
+      { name: 'Le Jayenge Le Jayenge', artist: 'Kishore Kumar', film: 'Chor Machaye Shor (1974)', vibe: 'Classic send-off', video: 'naWvNJ0MuUY' },
+      { name: 'Swag Se Swagat', artist: 'Vishal Dadlani · Neha Bhasin', film: 'Tiger Zinda Hai (2017)', vibe: 'Modern swagger', video: 'C5VrwXcx8Es' },
+      { name: 'Tera Yaar Bolda', artist: 'Surjit Bindrakhia', film: 'Punjabi', vibe: 'Punjabi energy', video: 'EL9L9DJKEWs' },
+    ],
+  },
+];
+
+const allSongs = groups.flatMap((g) => g.songs);
+
+const faqs = [
+  {
+    q: 'What is sehra bandi?',
+    a: "Sehra bandi is the ceremony where a veil of flowers, pearls or beads (the sehra) is tied to the groom's turban before he leaves for the wedding. It takes place at the groom's home, just before the baraat sets off, and is traditionally believed to protect him from the evil eye.",
+  },
+  {
+    q: 'Which song is played at sehra bandi?',
+    a: "Dulhe Ka Sehra from Dhadkan (2000), sung by Nusrat Fateh Ali Khan, is the best-known song written about the sehra itself. Families also play emotional classics like Baharon Phool Barsao and Aaj Mere Yaar Ki Shaadi Hai while the sehra is tied, then switch to upbeat songs once the groom mounts the ghodi.",
+  },
+  {
+    q: 'Who ties the sehra on the groom?',
+    a: "It depends on family custom. In many families an elder, such as the father or an uncle, ties the sehra, while the groom's sisters and bhabhis take part in the rituals around it.",
+  },
+  {
+    q: 'What is the difference between sehra bandi and ghodi chadhi?',
+    a: 'Sehra bandi is tying the sehra on the groom at home. Ghodi chadhi comes right after: the groom mounts the decorated mare, and the baraat procession begins.',
+  },
+  {
+    q: 'What are ghodiyan songs?',
+    a: "Ghodiyan are traditional Punjabi folk songs that the groom's female relatives sing for him in the days before the wedding and around the sehra and ghodi rituals. The bride's family has its own folk songs, called suhag.",
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: "Sehra Bandi Songs: Hindi Songs for the Groom's Sehra",
+      description: "Hindi songs for sehra bandi and ghodi chadhi, in order, from the emotional sehra tying to the moment the baraat leaves home.",
+      dateModified: '2026-11-29',
+      url: URL,
+      image: 'https://shadikibaraat.com/og/og-home.jpg',
+      publisher: { '@type': 'Organization', name: 'Shadi Ki Baraat', url: 'https://shadikibaraat.com/' },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://shadikibaraat.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Playlists', item: 'https://shadikibaraat.com/playlists/' },
+        { '@type': 'ListItem', position: 3, name: 'Sehra Bandi Songs', item: URL },
+      ],
+    },
+    {
+      '@type': 'ItemList',
+      name: 'Sehra Bandi Songs',
+      itemListElement: allSongs.map((s, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'MusicRecording',
+          name: s.name,
+          byArtist: { '@type': 'Person', name: s.artist },
+          url: `https://www.youtube.com/watch?v=${s.video}`,
+        },
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    },
+  ],
+};
+---
+
+<ArticleLayout
+  title="Sehra Bandi Songs List: Hindi Songs for the Groom's Sehra | Shadi Ki Baraat"
+  description="Hindi songs for sehra bandi and ghodi chadhi, in order, from the emotional sehra tying to the baraat leaving home. Play them ad-free."
+  badge="SEHRA BANDI"
+  jsonLd={jsonLd}
+>
+  <header class="article-header">
+    <p class="article-badge">Phase 1 · {phase1.shortTitle}</p>
+    <h1 class="article-title">Sehra Bandi Songs for the Groom</h1>
+    <p class="article-lead">
+      <strong>Sehra bandi is the moment the groom's sehra, a veil of flowers or beads, is tied to his turban before the baraat leaves home.</strong> It calls for two kinds of music: soft, emotional songs while the family gathers round, then a festive switch when he mounts the ghodi. Below are songs for both, in the order you'd play them. For the full first phase of the procession, see the <a href="/playlists/">complete baraat playlist</a>.
+    </p>
+  </header>
+
+  <div class="content-body">
+    <h2>What Happens at Sehra Bandi</h2>
+    <p>
+      Sehra bandi happens at the groom's home in the last hour before the baraat leaves. The groom is dressed in his sherwani and safa (turban), and the sehra is tied over the turban so the strings of flowers or pearls hang in front of his face. The sehra is traditionally believed to protect him from <em>nazar</em>, the evil eye. Who ties it depends on the family: often an elder such as the father or an uncle, with the sisters and bhabhis close by.
+    </p>
+    <p>
+      In many Punjabi and North Indian families, a few more customs follow. The bhabhi applies <em>surma</em> (kajal) to the groom's eyes and asks for a gift in return. A young nephew, the <em>sarbala</em>, is dressed like a small groom and rides with him. The women of the family sing <em>ghodiyan</em>, folk songs for the groom. Then comes <em>ghodi chadhi</em>: the groom mounts the mare and the baraat sets off.
+    </p>
+  </div>
+
+  {groups.map((g) => (
+    <section class="curated-category">
+      <h2 class="category-heading">{g.heading}</h2>
+      <p class="category-desc">{g.desc}</p>
+      <div class="song-cards-grid">
+        {g.songs.map((s) => (
+          <article class="editorial-song-card">
+            <div class="song-thumb-box">
+              <img class="song-thumb-img" src={`https://i.ytimg.com/vi/${s.video}/hqdefault.jpg`} alt={`${s.name}, ${s.film}`} loading="lazy" width="480" height="360" />
+            </div>
+            <div class="song-info">
+              <h3 class="song-name">{s.name}</h3>
+              <p class="song-artist">{s.artist} · {s.film}</p>
+              <span class="song-vibe-tag">{s.vibe}</span>
+            </div>
+            <button class="play-trigger-btn" data-video={s.video} data-title={`${s.name} — ${s.artist}`} aria-label={`Play ${s.name}`}>▶</button>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <section class="editorial-pro-tips">
+    <h3 class="tips-title">How to Plan the Sehra Bandi Music</h3>
+    <div class="tips-copy">
+      <p><strong>Plan for the length of the ceremony, not a fixed list.</strong> Most film songs run 3–5 minutes, so every 15 minutes of ritual needs about 3–5 songs. Keep a couple extra ready, because the sehra always takes longer than planned.</p>
+      <p><strong>Save the big switch for the ghodi.</strong> Keep the volume low and the songs emotional while the sehra is tied and the elders give their blessings. Change to a royal or high-energy track the moment the groom walks out to the mare. That change is what tells everyone the baraat has started.</p>
+      <p><strong>Then hand over to the procession.</strong> After ghodi chadhi, the music belongs to the band and the dhol. Carry on with <a href="/baraat-entry-songs-for-groom/">songs for the groom's entry</a>, or play the first phase of the <a href="/playlists/">baraat playlist</a> straight through. Unsure of a term? See the <a href="/baraat-meaning/">baraat glossary</a>.</p>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <h2 class="faq-heading">Frequently Asked Questions: Sehra Bandi Songs</h2>
+    {faqs.map((f) => (
+      <div class="faq-item">
+        <h3 class="faq-q">{f.q}</h3>
+        <p class="faq-a">{f.a}</p>
+      </div>
+    ))}
+  </section>
+</ArticleLayout>
