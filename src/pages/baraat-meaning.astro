@@ -1,6 +1,8 @@
 ---
 // src/pages/baraat-meaning.astro
 import ArticleLayout from '../layouts/ArticleLayout.astro';
+import songsData from '../data/songs.json';
+const { phases } = songsData;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -9,7 +11,7 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Baraat Meaning: What Is a Barat in an Indian Wedding?",
       "description": "Baraat (बारात) means the groom's wedding procession. Meaning in English, Hindi and Punjabi, the arrival and reception of the baraat, and the full 7-phase timeline.",
-      "dateModified": "2026-10-29",
+      "dateModified": "2026-11-29",
       "url": "https://shadikibaraat.com/baraat-meaning/",
       "image": "https://shadikibaraat.com/og/og-home.jpg",
       "publisher": {
@@ -64,6 +66,30 @@ const jsonLd = {
         },
         {
           "@type": "Question",
+          "name": "Is it baraat or barat? Which spelling is correct?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are correct. Baraat and barat are two English spellings of the same Hindi word, बारात. Baraat is the most common spelling in English; barat is common in India and in Punjabi. Baarat and baraath are less common variants."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a barati called in English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A barati (baraati, बाराती) is a guest in the groom's wedding procession. In English, baratis are called members of the groom's wedding party or the groom's procession."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does barat swagat mean in English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Barat swagat (बारात का स्वागत) means the welcome or reception of the baraat. When the groom's procession reaches the venue, the bride's family welcomes it with aarti, garlands and the Milni ceremony."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What is the difference between a Baraat and a Sangeet?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -93,8 +119,8 @@ const jsonLd = {
 ---
 
 <ArticleLayout
-  title="Baraat Meaning in English & Hindi: What Is a Barat? | Shadi Ki Baraat"
-  description="Baraat (बारात) means the groom's wedding procession to the bride's venue. Meaning in English and Hindi, arrival and reception of the baraat, rituals and timeline."
+  title="Barat Meaning in English: Baraat, Barati & Swagat | Shadi Ki Baraat"
+  description="Barat (बारात) is the groom's wedding procession. What barati, swagat, aagman and prasthan mean in English and Hindi, plus the right spelling."
   badge=""
   jsonLd={jsonLd}
 >
@@ -102,7 +128,7 @@ const jsonLd = {
     <p class="article-badge">Traditions & Culture · Complete Guide</p>
     <h1 class="article-title">Baraat Meaning: What Is a Barat in an Indian Wedding?</h1>
     <p class="article-lead">
-      <strong>A baraat (बारात, also spelled barat) is the groom's wedding procession</strong>: the groom rides a mare or car to the bride's venue while his family and friends, the <em>baraatis</em>, dance around him to a brass band and dhol. Below: what the word means in English, Hindi and Punjabi, what the arrival and reception of the baraat involve, and the seven phases of a modern baraat. You can also <a href="/playlists/">explore baraat playlists in Hindi</a> or <a href="/songs/">browse all 140 baraat songs</a>.
+      <strong>A baraat (बारात, also spelled barat) is the groom's wedding procession</strong>: the groom rides a mare or car to the bride's venue while his family and friends, the <em>baraatis</em>, dance around him to a brass band and dhol. Below: what the word means in English, Hindi and Punjabi, what the arrival and reception of the baraat involve, and the seven phases of a modern baraat. You can also <a href="/playlists/">explore baraat playlists in Hindi</a> or <a href="/songs/">browse the full Hindi shadi songs list</a>.
     </p>
   </header>
 
@@ -122,6 +148,33 @@ const jsonLd = {
       <li><strong>Punjabi:</strong> ਬਰਾਤ (barat), with the same meaning.</li>
       <li><strong>Baraati (बाराती):</strong> a guest who walks in the baraat.</li>
     </ul>
+
+    <h2>Baraat or Barat: Which Spelling Is Correct?</h2>
+    <p>
+      <strong>Both are correct.</strong> They are two English spellings of the same Hindi word, बारात. <em>Baraat</em>, with a double "a", shows the long vowel sound and is the most common spelling in English, including on Wikipedia. <em>Barat</em> is the simpler spelling and is common in India and in Punjabi (ਬਰਾਤ). <em>Baarat</em> and <em>baraath</em> are less common variants. The same applies to the guests: <em>baraati</em>, <em>barati</em> and <em>baarati</em> all mean the same thing.
+    </p>
+
+    <h2>Baraat Words in English: A Quick Glossary</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Word</th><th>Hindi</th><th>Meaning in English</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Baraat / Barat</td><td>बारात</td><td>The groom's wedding procession (shadi ki baraat: the wedding procession)</td></tr>
+          <tr><td>Baraati / Barati</td><td>बाराती</td><td>A guest in the groom's procession (the groom's wedding party)</td></tr>
+          <tr><td>Baraat ka aagman</td><td>बारात का आगमन</td><td>Arrival of the baraat at the wedding venue</td></tr>
+          <tr><td>Baraat ka swagat</td><td>बारात का स्वागत</td><td>Reception of the baraat: the bride's family welcomes the groom's procession</td></tr>
+          <tr><td>Baraat prasthan</td><td>बारात प्रस्थान</td><td>Departure of the baraat: the procession leaving for the wedding venue</td></tr>
+          <tr><td>Baraat jana</td><td>बारात जाना</td><td>To go with the baraat; to join the groom's procession</td></tr>
+          <tr><td>Baraat ghar</td><td>बारात घर</td><td>A wedding hall where the baraat is received and hosted</td></tr>
+          <tr><td>Janwasa</td><td>जनवासा</td><td>The place where the baraat rests before or after the wedding</td></tr>
+          <tr><td>Milni</td><td>मिलनी</td><td>Formal meeting of elders from both families at the gate</td></tr>
+          <tr><td>Sehra bandi</td><td>सेहरा बंदी</td><td>Tying the sehra (veil of flowers or beads) on the groom before he leaves</td></tr>
+          <tr><td>Ghodi chadhna</td><td>घोड़ी चढ़ना</td><td>The groom mounting the mare to start the procession</td></tr>
+        </tbody>
+      </table>
+    </div>
 
     <h2>Arrival and Reception of the Baraat</h2>
     <p>
@@ -143,45 +196,46 @@ const jsonLd = {
     <div class="timeline-milestones">
       <div class="milestone-card">
         <div class="milestone-time">Phase 01 · 5:30 PM</div>
-        <h3 class="milestone-title">Sehra Bandi</h3>
-        <p class="milestone-desc">The groom's sisters and bhabhis tie the traditional floral or beaded veil (sehra) over his turban to ward off the evil eye before departure. Check our curated <a href="/baraat-entry-songs-for-groom/">groom entry songs</a> for this ceremony.</p>
+        <h3 class="milestone-title">{phases[0].shortTitle}</h3>
+        <p class="milestone-desc">The groom's sisters and bhabhis tie the sehra (a veil of flowers or beads) over his turban, and he mounts the ghodi to begin the procession. <a href="/baraat-entry-songs-for-groom/">Hear the groom entry songs</a>.</p>
       </div>
 
       <div class="milestone-card">
         <div class="milestone-time">Phase 02 · 6:30 PM</div>
-        <h3 class="milestone-title">Baraat Nikli</h3>
-        <p class="milestone-desc">The procession officially starts. The groom mounts the mare (ghodi) or steps into the vintage convertible, the brass band strikes up the first anthem, and the street becomes an open celebration.</p>
+        <h3 class="milestone-title">{phases[1].shortTitle}</h3>
+        <p class="milestone-desc">The band and dhol players set the pace. When the procession reaches the venue gate, the bride's family welcomes it with aarti, garlands and the Milni. <a href="/playlists/">Hear the swagat and dhol playlist</a>.</p>
       </div>
 
       <div class="milestone-card">
         <div class="milestone-time">Phase 03 · 7:30 PM</div>
-        <h3 class="milestone-title">Pehli Gali (Street Dancing)</h3>
-        <p class="milestone-desc">The procession reaches narrow neighborhood lanes. Friends, cousins, and passing neighbors join the circle as live dhol beats echo off building balconies.</p>
+        <h3 class="milestone-title">{phases[2].shortTitle}</h3>
+        <p class="milestone-desc">The procession works through the lanes, and cousins and neighbours join the dance. The playful teasing between the two families, which continues later with joota chupai, starts here. <a href="/playlists/">Hear the street dancing songs</a>.</p>
       </div>
 
       <div class="milestone-card">
         <div class="milestone-time">Phase 04 · 8:30 PM</div>
-        <h3 class="milestone-title">Uncle Era</h3>
-        <p class="milestone-desc">The prime-time turning point. Senior uncles take off their jackets, loosen their collars, and take over the dance floor to nostalgic 90s Bollywood wedding classics.</p>
+        <h3 class="milestone-title">{phases[3].shortTitle}</h3>
+        <p class="milestone-desc">The elders take over the dance floor to 70s, 80s and 90s Bollywood classics. <a href="/old-hindi-baraat-songs/">Hear the old Hindi baraat songs</a>.</p>
       </div>
 
       <div class="milestone-card">
         <div class="milestone-time">Phase 05 · 9:30 PM</div>
-        <h3 class="milestone-title">DJ Ka Pralay</h3>
-        <p class="milestone-desc">The mobile DJ sound truck unleashes maximum bass. Pyrotechnics, CO2 jets, and high-voltage Punjabi dance-offs push the energy to its fever pitch.</p>
+        <h3 class="milestone-title">{phases[4].shortTitle}</h3>
+        <p class="milestone-desc">The DJ turns the volume up, and high-energy Punjabi and Bollywood tracks start a dance-off. <a href="/playlists/">Hear the DJ dance-off songs</a>.</p>
       </div>
 
       <div class="milestone-card">
         <div class="milestone-time">Phase 06 · 10:30 PM</div>
-        <h3 class="milestone-title">Dulhe Ki Entry & Milni</h3>
-        <p class="milestone-desc">The procession halts at the venue gates. The bride's family welcomes the baraatis with garlands, aarti, and the formal introduction of corresponding elders (Milni).</p>
+        <h3 class="milestone-title">{phases[5].shortTitle}</h3>
+        <p class="milestone-desc">The groom's side and the bride's side face off in a friendly dance battle, each trying to out-dance the other. <a href="/playlists/">Hear the ladkewale vs ladkiwale songs</a>.</p>
       </div>
 
       <div class="milestone-card">
         <div class="milestone-time">Phase 07 · Midnight</div>
-        <h3 class="milestone-title">Bas Ek Gaana Aur</h3>
-        <p class="milestone-desc">The dhol rests, hot kulhad chai is poured, and a tight-knit crew refuses to leave the dance floor until the DJ plays one final acoustic track.</p>
+        <h3 class="milestone-title">{phases[6].shortTitle}</h3>
+        <p class="milestone-desc">After the rituals, the last baraatis standing keep the party going with one more song. <a href="/playlists/">Hear the late-night party songs</a>.</p>
       </div>
+
     </div>
 
     <h2>3. Guest Etiquette: What You Need to Know</h2>
@@ -209,6 +263,21 @@ const jsonLd = {
     <div class="faq-item">
       <h3 class="faq-q">What does arrival of baraat mean?</h3>
       <p class="faq-a">Arrival of baraat (baraat ka aagman, बारात का आगमन) is the moment the groom's procession reaches the wedding venue. The bride's family then receives the baraat with garlands, aarti and the Milni ceremony, which is called the reception or swagat of the baraat.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 class="faq-q">Is it baraat or barat? Which spelling is correct?</h3>
+      <p class="faq-a">Both are correct. Baraat and barat are two English spellings of the same Hindi word, बारात. Baraat is the most common spelling in English; barat is common in India and in Punjabi. Baarat and baraath are less common variants.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 class="faq-q">What is a barati called in English?</h3>
+      <p class="faq-a">A barati (baraati, बाराती) is a guest in the groom's wedding procession. In English, baratis are called members of the groom's wedding party or the groom's procession.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3 class="faq-q">What does barat swagat mean in English?</h3>
+      <p class="faq-a">Barat swagat (बारात का स्वागत) means the welcome or reception of the baraat. When the groom's procession reaches the venue, the bride's family welcomes it with aarti, garlands and the Milni ceremony.</p>
     </div>
 
     <div class="faq-item">

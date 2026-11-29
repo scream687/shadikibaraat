@@ -230,6 +230,37 @@ const {
     margin: 32px 0;
   }
 
+  .table-wrap {
+    overflow-x: auto;
+    margin: 24px 0 32px;
+    border: 1px solid rgba(229, 176, 97, 0.22);
+    border-radius: 14px;
+  }
+
+  .table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+
+  .table-wrap th,
+  .table-wrap td {
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(229, 176, 97, 0.12);
+    vertical-align: top;
+  }
+
+  .table-wrap th {
+    color: var(--gold);
+    font-weight: 700;
+    background: rgba(229, 176, 97, 0.08);
+  }
+
+  .table-wrap tr:last-child td {
+    border-bottom: none;
+  }
+
   .callout-title {
     font-size: 18px;
     font-weight: 700;

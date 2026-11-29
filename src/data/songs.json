@@ -309,7 +309,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=IRIwWumNlgk",
           "thumbnail": "https://i.ytimg.com/vi/IRIwWumNlgk/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "Sehra Bandi & Entry"
     },
     {
       "phase": 2,
@@ -618,7 +619,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=zAPSCawQ6CM",
           "thumbnail": "https://i.ytimg.com/vi/zAPSCawQ6CM/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "Swagat & Dhol Ki Thaap"
     },
     {
       "phase": 3,
@@ -927,7 +929,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=kfIs13PvdUg",
           "thumbnail": "https://i.ytimg.com/vi/kfIs13PvdUg/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "Pehli Gali & Joota Chupai"
     },
     {
       "phase": 4,
@@ -1236,7 +1239,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=JP0Rh_Zo41k",
           "thumbnail": "https://i.ytimg.com/vi/JP0Rh_Zo41k/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "Uncle Era"
     },
     {
       "phase": 5,
@@ -1545,7 +1549,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=OhNCUgJXgK0",
           "thumbnail": "https://i.ytimg.com/vi/OhNCUgJXgK0/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "DJ Ka Panga"
     },
     {
       "phase": 6,
@@ -1854,7 +1859,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=ukYa2aAx-SM",
           "thumbnail": "https://i.ytimg.com/vi/ukYa2aAx-SM/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "Ladkewale vs Ladkiwale"
     },
     {
       "phase": 7,
@@ -2163,7 +2169,8 @@
           "youtubeUrl": "https://www.youtube.com/watch?v=YnzN4DM0gAA",
           "thumbnail": "https://i.ytimg.com/vi/YnzN4DM0gAA/hqdefault.jpg"
         }
-      ]
+      ],
+      "shortTitle": "Bas Ek Peg"
     }
   ],
   "songs": [

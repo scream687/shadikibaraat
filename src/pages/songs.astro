@@ -23,8 +23,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title="Shadi Songs List Hindi: 140 Wedding & Baraat Songs | Shadi Ki Baraat"
-  description="Explore a curated Hindi shadi songs list: 140 wedding favourites, evergreen old songs and family dance anthems, grouped by baraat moment. Find songs for your wedding playlist."
+  title="Shadi Songs List Hindi: 140 Wedding Songs for Every Ritual | Shadi Ki Baraat"
+  description="Explore a curated Hindi shadi songs list: 140 wedding favourites, evergreen old songs and family dance anthems, searchable and filterable by wedding moment. Find songs for your shadi playlist."
   ogImage="/og/og-home.jpg"
   jsonLd={jsonLd}
 >
@@ -63,13 +63,9 @@ const jsonLd = {
       <!-- Phase Pills -->
       <div class="phase-pills-wrap" id="phasePills">
         <button class="phase-pill active" data-phase="all">All <span class="phase-pill-count">(140)</span></button>
-        <button class="phase-pill" data-phase="1">Phase 1 · Sehra Bandi <span class="phase-pill-count">(20)</span></button>
-        <button class="phase-pill" data-phase="2">Phase 2 · Swagat & Dhol <span class="phase-pill-count">(20)</span></button>
-        <button class="phase-pill" data-phase="3">Phase 3 · Pehli Gali <span class="phase-pill-count">(20)</span></button>
-        <button class="phase-pill" data-phase="4">Phase 4 · Uncle Era <span class="phase-pill-count">(20)</span></button>
-        <button class="phase-pill" data-phase="5">Phase 5 · DJ Ka Panga <span class="phase-pill-count">(20)</span></button>
-        <button class="phase-pill" data-phase="6">Phase 6 · Ladkewale vs Ladkiwale <span class="phase-pill-count">(20)</span></button>
-        <button class="phase-pill" data-phase="7">Phase 7 · Bas Ek Peg <span class="phase-pill-count">(20)</span></button>
+        {songsData.phases.map((p) => (
+          <button class="phase-pill" data-phase={p.phase}>Phase {p.phase} · {p.shortTitle} <span class="phase-pill-count">({p.songs.length})</span></button>
+        ))}
       </div>
 
       <!-- Filter status -->
